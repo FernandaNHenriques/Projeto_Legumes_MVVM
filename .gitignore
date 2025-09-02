@@ -1,0 +1,24 @@
+# Arquivos de usuário e cache do Visual Studio
+.vs/
+*.suo
+*.user
+*.userprefs
+
+# Pastas de build
+[Dd]ebug/
+[Rr]elease/
+bin/
+obj/
+
+# Arquivos de log e teste
+*.log
+TestResults/
+
+# Arquivos de pacote (NuGet)
+packages/
+*.nupkg
+
+# Arquivos de banco de dados
+*.db
+*.db-shm
+*.db-wal
